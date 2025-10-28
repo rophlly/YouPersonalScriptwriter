@@ -1,0 +1,26 @@
+# 多智能体协作框架核心依赖
+# 以下为Python内置模块，无需安装
+# asyncio - 异步编程支持
+# dataclasses - 数据类支持  
+# typing - 类型注解支持
+# json - JSON处理
+# datetime - 时间处理
+# abc - 抽象基类
+
+# Web界面依赖
+streamlit>=1.28.0
+
+# API服务器依赖
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# AI集成依赖
+openai>=1.0.0  # OpenAI SDK，用于DeepSeek API调用
+
+# 系统监控依赖
+psutil>=5.9.0  # 系统资源监控，用于自适应并行
+
+# 可选的其他AI集成依赖
+# requests>=2.31.0  # HTTP请求支持
+# anthropic>=0.3.0  # 如果要集成Claude API
