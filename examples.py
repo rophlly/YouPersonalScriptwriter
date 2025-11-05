@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 AI多智能体剧本生成系统 - 代码示例
 AI Multi-Agent Script Generation System - Code Examples
@@ -8,7 +9,7 @@ AI Multi-Agent Script Generation System - Code Examples
 
 import asyncio
 import json
-from ai_agents import AIMultiAgentOrchestrator
+from core.ai_agents import AIMultiAgentOrchestrator
 
 
 async def basic_usage_example():
