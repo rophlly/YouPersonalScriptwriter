@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 基于DeepSeek大模型的多智能体剧本生成系统 - 启动脚本
 AI-Powered Multi-Agent Script Generation System - Launcher
@@ -12,8 +13,8 @@ from pathlib import Path
 
 def run_ai_framework():
     """运行AI框架示例"""
-    print("🤖 启动AI多智能体剧本生成框架...")
-    subprocess.run([sys.executable, "ai_agents.py"])
+    print("[AI] 启动AI多智能体剧本生成框架...")
+    subprocess.run([sys.executable, "core/ai_agents.py"])
 
 
 def run_test():
@@ -30,16 +31,16 @@ def analyze_tokens():
 
 def run_web_interface():
     """启动Web界面"""
-    print("🌐 启动Web界面...")
-    print("📖 界面地址: http://localhost:8501")
-    subprocess.run([sys.executable, "-m", "streamlit", "run", "web_interface.py"])
+    print("[WEB] 启动Web界面...")
+    print("[INFO] 界面地址: http://localhost:8501")
+    subprocess.run([sys.executable, "-m", "streamlit", "run", "core/web_interface.py"])
 
 
 def run_api_server():
     """启动API服务器"""
-    print("🚀 启动API服务器...")
-    print("📖 API文档: http://localhost:8000/docs")
-    subprocess.run([sys.executable, "api_server.py"])
+    print("[API] 启动API服务器...")
+    print("[INFO] API文档: http://localhost:8000/docs")
+    subprocess.run([sys.executable, "core/api_server.py"])
 
 
 def install_dependencies():
@@ -50,7 +51,7 @@ def install_dependencies():
 
 def check_dependencies():
     """检查依赖"""
-    print("🔍 检查依赖...")
+    print("[CHECK] 检查依赖...")
     
     required_packages = {
         "streamlit": "Web界面",
@@ -65,25 +66,25 @@ def check_dependencies():
     for package, description in required_packages.items():
         try:
             __import__(package)
-            print(f"✅ {package} - {description}")
+            print(f"[OK] {package} - {description}")
         except ImportError:
-            print(f"❌ {package} - {description} (未安装)")
+            print(f"[MISSING] {package} - {description} (未安装)")
             missing_packages.append(package)
     
     if missing_packages:
-        print(f"\n⚠️ 缺少依赖: {', '.join(missing_packages)}")
+        print(f"\n[WARNING] 缺少依赖: {', '.join(missing_packages)}")
         print("运行 'python run.py --install' 安装依赖")
         return False
     else:
-        print("\n✅ 所有依赖已安装")
+        print("\n[OK] 所有依赖已安装")
         
         # 检查AI配置
         try:
-            from config import Config
-            print("\n🤖 AI配置检查:")
+            from core.config import Config
+            print("\n[AI] AI配置检查:")
             Config.print_config_status()
         except Exception as e:
-            print(f"\n⚠️ AI配置检查失败: {str(e)}")
+            print(f"\n[ERROR] AI配置检查失败: {str(e)}")
         
         return True
 
@@ -91,7 +92,7 @@ def check_dependencies():
 def show_help():
     """显示帮助信息"""
     help_text = """
-🤖 基于DeepSeek大模型的多智能体剧本生成系统
+基于DeepSeek大模型的多智能体剧本生成系统
 
 使用方法:
   python run.py [选项]
@@ -125,7 +126,7 @@ Web界面功能:
   💾 一键导出下载
   📦 批量生成支持
 
-⚠️ 注意: 本系统需要DeepSeek API密钥才能正常工作
+注意: 本系统需要DeepSeek API密钥才能正常工作
    请先设置环境变量: DEEPSEEK_API_KEY=your-api-key
    或运行 'python run.py --config' 创建配置文件
 """
@@ -158,7 +159,7 @@ def main():
     elif args.check:
         check_dependencies()
     elif args.config:
-        from config import create_env_example
+        from core.config import create_env_example
         create_env_example()
     elif args.framework:
         run_ai_framework()

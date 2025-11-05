@@ -1,0 +1,2782 @@
+[
+  {
+    "timestamp": "2025-10-26T20:26:21.019013",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 252,
+    "completion_tokens": 979,
+    "total_tokens": 1231
+  },
+  {
+    "timestamp": "2025-10-26T20:27:25.826387",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1332,
+    "completion_tokens": 1675,
+    "total_tokens": 3007
+  },
+  {
+    "timestamp": "2025-10-26T20:28:39.005096",
+    "agent_name": "AI编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2443,
+    "completion_tokens": 2000,
+    "total_tokens": 4443
+  },
+  {
+    "timestamp": "2025-10-26T20:29:51.487536",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 6596,
+    "completion_tokens": 2000,
+    "total_tokens": 8596
+  },
+  {
+    "timestamp": "2025-10-26T20:34:33.268475",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 253,
+    "completion_tokens": 943,
+    "total_tokens": 1196
+  },
+  {
+    "timestamp": "2025-10-26T20:35:27.325253",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1293,
+    "completion_tokens": 1449,
+    "total_tokens": 2742
+  },
+  {
+    "timestamp": "2025-10-26T20:36:40.113076",
+    "agent_name": "AI编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4099,
+    "completion_tokens": 2000,
+    "total_tokens": 6099
+  },
+  {
+    "timestamp": "2025-10-26T20:37:53.089117",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 6639,
+    "completion_tokens": 2000,
+    "total_tokens": 8639
+  },
+  {
+    "timestamp": "2025-10-26T21:17:22.782254",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 252,
+    "completion_tokens": 819,
+    "total_tokens": 1071
+  },
+  {
+    "timestamp": "2025-10-26T21:18:11.139212",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1174,
+    "completion_tokens": 1177,
+    "total_tokens": 2351
+  },
+  {
+    "timestamp": "2025-10-26T21:19:26.350968",
+    "agent_name": "AI编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3267,
+    "completion_tokens": 2001,
+    "total_tokens": 5268
+  },
+  {
+    "timestamp": "2025-10-26T21:20:40.153861",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 6508,
+    "completion_tokens": 1999,
+    "total_tokens": 8507
+  },
+  {
+    "timestamp": "2025-10-26T21:21:43.890368",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 254,
+    "completion_tokens": 819,
+    "total_tokens": 1073
+  },
+  {
+    "timestamp": "2025-10-26T21:50:22.194962",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 251,
+    "completion_tokens": 871,
+    "total_tokens": 1122
+  },
+  {
+    "timestamp": "2025-10-26T21:51:22.284816",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1223,
+    "completion_tokens": 1612,
+    "total_tokens": 2835
+  },
+  {
+    "timestamp": "2025-10-26T21:54:18.191943",
+    "agent_name": "AI编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4093,
+    "completion_tokens": 5000,
+    "total_tokens": 9093
+  },
+  {
+    "timestamp": "2025-10-26T21:55:48.301903",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 6568,
+    "completion_tokens": 2529,
+    "total_tokens": 9097
+  },
+  {
+    "timestamp": "2025-10-26T22:28:01.162295",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 633,
+    "completion_tokens": 952,
+    "total_tokens": 1585
+  },
+  {
+    "timestamp": "2025-10-26T22:28:54.491900",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1307,
+    "completion_tokens": 1417,
+    "total_tokens": 2724
+  },
+  {
+    "timestamp": "2025-10-26T22:30:28.057460",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5372,
+    "completion_tokens": 2499,
+    "total_tokens": 7871
+  },
+  {
+    "timestamp": "2025-10-26T22:35:08.869178",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 634,
+    "completion_tokens": 839,
+    "total_tokens": 1473
+  },
+  {
+    "timestamp": "2025-10-26T22:37:39.955259",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 632,
+    "completion_tokens": 814,
+    "total_tokens": 1446
+  },
+  {
+    "timestamp": "2025-10-26T22:38:39.153634",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1168,
+    "completion_tokens": 1540,
+    "total_tokens": 2708
+  },
+  {
+    "timestamp": "2025-10-26T22:40:36.626793",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 7542,
+    "completion_tokens": 3220,
+    "total_tokens": 10762
+  },
+  {
+    "timestamp": "2025-10-26T23:10:12.017047",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 632,
+    "completion_tokens": 829,
+    "total_tokens": 1461
+  },
+  {
+    "timestamp": "2025-10-26T23:11:02.838163",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1190,
+    "completion_tokens": 1368,
+    "total_tokens": 2558
+  },
+  {
+    "timestamp": "2025-10-26T23:15:35.232180",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 505,
+    "completion_tokens": 792,
+    "total_tokens": 1297
+  },
+  {
+    "timestamp": "2025-10-26T23:24:14.333256",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 632,
+    "completion_tokens": 902,
+    "total_tokens": 1534
+  },
+  {
+    "timestamp": "2025-10-26T23:24:57.205748",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1263,
+    "completion_tokens": 1168,
+    "total_tokens": 2431
+  },
+  {
+    "timestamp": "2025-10-26T23:25:15.342191",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2831,
+    "completion_tokens": 447,
+    "total_tokens": 3278
+  },
+  {
+    "timestamp": "2025-10-26T23:25:38.691493",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3310,
+    "completion_tokens": 622,
+    "total_tokens": 3932
+  },
+  {
+    "timestamp": "2025-10-26T23:26:04.594576",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2861,
+    "completion_tokens": 675,
+    "total_tokens": 3536
+  },
+  {
+    "timestamp": "2025-10-26T23:26:25.600024",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3331,
+    "completion_tokens": 567,
+    "total_tokens": 3898
+  },
+  {
+    "timestamp": "2025-10-26T23:26:56.476710",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2887,
+    "completion_tokens": 840,
+    "total_tokens": 3727
+  },
+  {
+    "timestamp": "2025-10-26T23:27:20.372824",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3358,
+    "completion_tokens": 618,
+    "total_tokens": 3976
+  },
+  {
+    "timestamp": "2025-10-26T23:27:51.564424",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2888,
+    "completion_tokens": 817,
+    "total_tokens": 3705
+  },
+  {
+    "timestamp": "2025-10-26T23:28:27.425467",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3364,
+    "completion_tokens": 944,
+    "total_tokens": 4308
+  },
+  {
+    "timestamp": "2025-10-26T23:28:56.641967",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2889,
+    "completion_tokens": 813,
+    "total_tokens": 3702
+  },
+  {
+    "timestamp": "2025-10-26T23:29:24.524513",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3358,
+    "completion_tokens": 759,
+    "total_tokens": 4117
+  },
+  {
+    "timestamp": "2025-10-26T23:29:52.918617",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2887,
+    "completion_tokens": 753,
+    "total_tokens": 3640
+  },
+  {
+    "timestamp": "2025-10-26T23:30:14.666044",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3346,
+    "completion_tokens": 590,
+    "total_tokens": 3936
+  },
+  {
+    "timestamp": "2025-10-26T23:30:36.067366",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2886,
+    "completion_tokens": 595,
+    "total_tokens": 3481
+  },
+  {
+    "timestamp": "2025-10-26T23:31:07.758528",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3358,
+    "completion_tokens": 846,
+    "total_tokens": 4204
+  },
+  {
+    "timestamp": "2025-10-26T23:31:29.183167",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2883,
+    "completion_tokens": 591,
+    "total_tokens": 3474
+  },
+  {
+    "timestamp": "2025-10-26T23:32:00.232539",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3340,
+    "completion_tokens": 848,
+    "total_tokens": 4188
+  },
+  {
+    "timestamp": "2025-10-26T23:32:35.527186",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2879,
+    "completion_tokens": 1013,
+    "total_tokens": 3892
+  },
+  {
+    "timestamp": "2025-10-26T23:32:57.137158",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3322,
+    "completion_tokens": 595,
+    "total_tokens": 3917
+  },
+  {
+    "timestamp": "2025-10-26T23:33:28.032639",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2877,
+    "completion_tokens": 854,
+    "total_tokens": 3731
+  },
+  {
+    "timestamp": "2025-10-26T23:33:49.356308",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3346,
+    "completion_tokens": 581,
+    "total_tokens": 3927
+  },
+  {
+    "timestamp": "2025-10-26T23:34:19.539346",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2877,
+    "completion_tokens": 852,
+    "total_tokens": 3729
+  },
+  {
+    "timestamp": "2025-10-26T23:34:41.364192",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3340,
+    "completion_tokens": 613,
+    "total_tokens": 3953
+  },
+  {
+    "timestamp": "2025-10-26T23:35:05.737508",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2882,
+    "completion_tokens": 683,
+    "total_tokens": 3565
+  },
+  {
+    "timestamp": "2025-10-26T23:35:41.825053",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3352,
+    "completion_tokens": 1002,
+    "total_tokens": 4354
+  },
+  {
+    "timestamp": "2025-10-26T23:36:04.001787",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2880,
+    "completion_tokens": 609,
+    "total_tokens": 3489
+  },
+  {
+    "timestamp": "2025-10-26T23:36:43.348541",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3334,
+    "completion_tokens": 1114,
+    "total_tokens": 4448
+  },
+  {
+    "timestamp": "2025-10-26T23:37:13.744748",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2877,
+    "completion_tokens": 892,
+    "total_tokens": 3769
+  },
+  {
+    "timestamp": "2025-10-26T23:37:44.846200",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3324,
+    "completion_tokens": 871,
+    "total_tokens": 4195
+  },
+  {
+    "timestamp": "2025-10-26T23:38:19.223476",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2874,
+    "completion_tokens": 987,
+    "total_tokens": 3861
+  },
+  {
+    "timestamp": "2025-10-26T23:38:42.152676",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3334,
+    "completion_tokens": 629,
+    "total_tokens": 3963
+  },
+  {
+    "timestamp": "2025-10-26T23:39:18.370164",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2873,
+    "completion_tokens": 1027,
+    "total_tokens": 3900
+  },
+  {
+    "timestamp": "2025-10-26T23:39:46.136365",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3328,
+    "completion_tokens": 709,
+    "total_tokens": 4037
+  },
+  {
+    "timestamp": "2025-10-26T23:40:30.959299",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2875,
+    "completion_tokens": 1219,
+    "total_tokens": 4094
+  },
+  {
+    "timestamp": "2025-10-26T23:41:06.089682",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3334,
+    "completion_tokens": 930,
+    "total_tokens": 4264
+  },
+  {
+    "timestamp": "2025-10-26T23:41:39.661764",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2873,
+    "completion_tokens": 884,
+    "total_tokens": 3757
+  },
+  {
+    "timestamp": "2025-10-26T23:42:02.262964",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3322,
+    "completion_tokens": 601,
+    "total_tokens": 3923
+  },
+  {
+    "timestamp": "2025-10-26T23:44:00.051692",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 17603,
+    "completion_tokens": 3274,
+    "total_tokens": 20877
+  },
+  {
+    "timestamp": "2025-10-27T20:06:15.769122",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 637,
+    "completion_tokens": 686,
+    "total_tokens": 1323
+  },
+  {
+    "timestamp": "2025-10-27T20:06:54.133051",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1040,
+    "completion_tokens": 1023,
+    "total_tokens": 2063
+  },
+  {
+    "timestamp": "2025-10-27T20:07:30.181868",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2428,
+    "completion_tokens": 981,
+    "total_tokens": 3409
+  },
+  {
+    "timestamp": "2025-10-27T20:08:02.526157",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3162,
+    "completion_tokens": 788,
+    "total_tokens": 3950
+  },
+  {
+    "timestamp": "2025-10-27T20:08:31.217323",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2458,
+    "completion_tokens": 748,
+    "total_tokens": 3206
+  },
+  {
+    "timestamp": "2025-10-27T20:08:58.629999",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3164,
+    "completion_tokens": 686,
+    "total_tokens": 3850
+  },
+  {
+    "timestamp": "2025-10-27T20:09:33.252185",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2482,
+    "completion_tokens": 915,
+    "total_tokens": 3397
+  },
+  {
+    "timestamp": "2025-10-27T20:10:09.216507",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3178,
+    "completion_tokens": 898,
+    "total_tokens": 4076
+  },
+  {
+    "timestamp": "2025-10-27T20:10:40.357322",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2474,
+    "completion_tokens": 824,
+    "total_tokens": 3298
+  },
+  {
+    "timestamp": "2025-10-27T20:11:21.263006",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3160,
+    "completion_tokens": 1050,
+    "total_tokens": 4210
+  },
+  {
+    "timestamp": "2025-10-27T20:11:56.477227",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2471,
+    "completion_tokens": 934,
+    "total_tokens": 3405
+  },
+  {
+    "timestamp": "2025-10-27T20:12:31.213510",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3166,
+    "completion_tokens": 880,
+    "total_tokens": 4046
+  },
+  {
+    "timestamp": "2025-10-27T20:13:04.260757",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2469,
+    "completion_tokens": 887,
+    "total_tokens": 3356
+  },
+  {
+    "timestamp": "2025-10-27T20:13:36.548128",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3166,
+    "completion_tokens": 837,
+    "total_tokens": 4003
+  },
+  {
+    "timestamp": "2025-10-27T20:14:09.848082",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2475,
+    "completion_tokens": 856,
+    "total_tokens": 3331
+  },
+  {
+    "timestamp": "2025-10-27T20:14:35.336922",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3196,
+    "completion_tokens": 637,
+    "total_tokens": 3833
+  },
+  {
+    "timestamp": "2025-10-27T20:15:13.743760",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2477,
+    "completion_tokens": 1020,
+    "total_tokens": 3497
+  },
+  {
+    "timestamp": "2025-10-27T20:15:55.341783",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3178,
+    "completion_tokens": 1071,
+    "total_tokens": 4249
+  },
+  {
+    "timestamp": "2025-10-27T20:17:00.612590",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 8433,
+    "completion_tokens": 1633,
+    "total_tokens": 10066
+  },
+  {
+    "timestamp": "2025-10-27T20:21:04.497861",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 504,
+    "completion_tokens": 623,
+    "total_tokens": 1127
+  },
+  {
+    "timestamp": "2025-10-27T21:02:11.368847",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 633,
+    "completion_tokens": 902,
+    "total_tokens": 1535
+  },
+  {
+    "timestamp": "2025-10-27T21:17:55.322672",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 632,
+    "completion_tokens": 987,
+    "total_tokens": 1619
+  },
+  {
+    "timestamp": "2025-10-27T21:18:35.863308",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1355,
+    "completion_tokens": 1002,
+    "total_tokens": 2357
+  },
+  {
+    "timestamp": "2025-10-27T21:18:58.959108",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2740,
+    "completion_tokens": 565,
+    "total_tokens": 3305
+  },
+  {
+    "timestamp": "2025-10-27T21:19:27.392312",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2742,
+    "completion_tokens": 753,
+    "total_tokens": 3495
+  },
+  {
+    "timestamp": "2025-10-27T21:19:51.378572",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2735,
+    "completion_tokens": 606,
+    "total_tokens": 3341
+  },
+  {
+    "timestamp": "2025-10-27T21:20:17.806517",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2789,
+    "completion_tokens": 669,
+    "total_tokens": 3458
+  },
+  {
+    "timestamp": "2025-10-27T21:20:47.406399",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3842,
+    "completion_tokens": 743,
+    "total_tokens": 4585
+  },
+  {
+    "timestamp": "2025-10-27T21:21:15.227718",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2801,
+    "completion_tokens": 690,
+    "total_tokens": 3491
+  },
+  {
+    "timestamp": "2025-10-27T21:21:43.042696",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3854,
+    "completion_tokens": 698,
+    "total_tokens": 4552
+  },
+  {
+    "timestamp": "2025-10-27T21:22:05.973538",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2759,
+    "completion_tokens": 576,
+    "total_tokens": 3335
+  },
+  {
+    "timestamp": "2025-10-27T21:22:32.539932",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3812,
+    "completion_tokens": 687,
+    "total_tokens": 4499
+  },
+  {
+    "timestamp": "2025-10-27T21:22:56.899381",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2739,
+    "completion_tokens": 584,
+    "total_tokens": 3323
+  },
+  {
+    "timestamp": "2025-10-27T21:23:28.327697",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2734,
+    "completion_tokens": 817,
+    "total_tokens": 3551
+  },
+  {
+    "timestamp": "2025-10-27T21:24:00.310346",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2734,
+    "completion_tokens": 817,
+    "total_tokens": 3551
+  },
+  {
+    "timestamp": "2025-10-27T21:24:22.653269",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2783,
+    "completion_tokens": 549,
+    "total_tokens": 3332
+  },
+  {
+    "timestamp": "2025-10-27T21:24:56.841266",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3836,
+    "completion_tokens": 858,
+    "total_tokens": 4694
+  },
+  {
+    "timestamp": "2025-10-27T21:25:19.631994",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2753,
+    "completion_tokens": 585,
+    "total_tokens": 3338
+  },
+  {
+    "timestamp": "2025-10-27T21:25:47.816802",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3806,
+    "completion_tokens": 713,
+    "total_tokens": 4519
+  },
+  {
+    "timestamp": "2025-10-27T21:26:11.444027",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2753,
+    "completion_tokens": 597,
+    "total_tokens": 3350
+  },
+  {
+    "timestamp": "2025-10-27T21:26:44.788855",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3806,
+    "completion_tokens": 851,
+    "total_tokens": 4657
+  },
+  {
+    "timestamp": "2025-10-27T21:27:16.488592",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2734,
+    "completion_tokens": 792,
+    "total_tokens": 3526
+  },
+  {
+    "timestamp": "2025-10-27T21:27:43.968093",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2735,
+    "completion_tokens": 702,
+    "total_tokens": 3437
+  },
+  {
+    "timestamp": "2025-10-27T21:28:24.079258",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2732,
+    "completion_tokens": 1005,
+    "total_tokens": 3737
+  },
+  {
+    "timestamp": "2025-10-27T21:28:46.699494",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2753,
+    "completion_tokens": 586,
+    "total_tokens": 3339
+  },
+  {
+    "timestamp": "2025-10-27T21:29:18.766963",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3806,
+    "completion_tokens": 823,
+    "total_tokens": 4629
+  },
+  {
+    "timestamp": "2025-10-27T21:29:40.959171",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2759,
+    "completion_tokens": 531,
+    "total_tokens": 3290
+  },
+  {
+    "timestamp": "2025-10-27T21:30:10.342709",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3812,
+    "completion_tokens": 744,
+    "total_tokens": 4556
+  },
+  {
+    "timestamp": "2025-10-27T21:30:33.657510",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2741,
+    "completion_tokens": 565,
+    "total_tokens": 3306
+  },
+  {
+    "timestamp": "2025-10-27T21:31:01.443006",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3794,
+    "completion_tokens": 710,
+    "total_tokens": 4504
+  },
+  {
+    "timestamp": "2025-10-27T21:31:31.316080",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2730,
+    "completion_tokens": 757,
+    "total_tokens": 3487
+  },
+  {
+    "timestamp": "2025-10-27T21:32:07.684495",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2734,
+    "completion_tokens": 944,
+    "total_tokens": 3678
+  },
+  {
+    "timestamp": "2025-10-27T21:32:40.765834",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2733,
+    "completion_tokens": 845,
+    "total_tokens": 3578
+  },
+  {
+    "timestamp": "2025-10-27T21:33:06.675365",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2729,
+    "completion_tokens": 597,
+    "total_tokens": 3326
+  },
+  {
+    "timestamp": "2025-10-27T21:33:35.640415",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3782,
+    "completion_tokens": 744,
+    "total_tokens": 4526
+  },
+  {
+    "timestamp": "2025-10-27T21:33:59.359378",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2753,
+    "completion_tokens": 603,
+    "total_tokens": 3356
+  },
+  {
+    "timestamp": "2025-10-27T21:34:25.684738",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3806,
+    "completion_tokens": 688,
+    "total_tokens": 4494
+  },
+  {
+    "timestamp": "2025-10-27T21:34:48.086254",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2747,
+    "completion_tokens": 550,
+    "total_tokens": 3297
+  },
+  {
+    "timestamp": "2025-10-27T21:35:15.994366",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3800,
+    "completion_tokens": 704,
+    "total_tokens": 4504
+  },
+  {
+    "timestamp": "2025-10-27T21:35:45.832208",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2733,
+    "completion_tokens": 784,
+    "total_tokens": 3517
+  },
+  {
+    "timestamp": "2025-10-27T21:36:15.191420",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2729,
+    "completion_tokens": 770,
+    "total_tokens": 3499
+  },
+  {
+    "timestamp": "2025-10-27T21:36:43.405597",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2733,
+    "completion_tokens": 736,
+    "total_tokens": 3469
+  },
+  {
+    "timestamp": "2025-10-27T21:37:05.574004",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2747,
+    "completion_tokens": 571,
+    "total_tokens": 3318
+  },
+  {
+    "timestamp": "2025-10-27T21:37:33.385938",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3800,
+    "completion_tokens": 695,
+    "total_tokens": 4495
+  },
+  {
+    "timestamp": "2025-10-27T21:37:56.791933",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2723,
+    "completion_tokens": 575,
+    "total_tokens": 3298
+  },
+  {
+    "timestamp": "2025-10-27T21:38:29.858265",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3776,
+    "completion_tokens": 849,
+    "total_tokens": 4625
+  },
+  {
+    "timestamp": "2025-10-27T21:38:53.049480",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2747,
+    "completion_tokens": 584,
+    "total_tokens": 3331
+  },
+  {
+    "timestamp": "2025-10-27T21:39:28.471243",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3800,
+    "completion_tokens": 924,
+    "total_tokens": 4724
+  },
+  {
+    "timestamp": "2025-10-27T21:39:57.798167",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2731,
+    "completion_tokens": 753,
+    "total_tokens": 3484
+  },
+  {
+    "timestamp": "2025-10-27T21:40:32.434224",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2732,
+    "completion_tokens": 881,
+    "total_tokens": 3613
+  },
+  {
+    "timestamp": "2025-10-27T21:41:08.687541",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2733,
+    "completion_tokens": 925,
+    "total_tokens": 3658
+  },
+  {
+    "timestamp": "2025-10-27T21:41:32.628323",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2735,
+    "completion_tokens": 583,
+    "total_tokens": 3318
+  },
+  {
+    "timestamp": "2025-10-27T21:41:59.776670",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3788,
+    "completion_tokens": 693,
+    "total_tokens": 4481
+  },
+  {
+    "timestamp": "2025-10-27T21:42:26.481822",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2741,
+    "completion_tokens": 621,
+    "total_tokens": 3362
+  },
+  {
+    "timestamp": "2025-10-27T21:42:54.214586",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3794,
+    "completion_tokens": 706,
+    "total_tokens": 4500
+  },
+  {
+    "timestamp": "2025-10-27T21:43:19.384099",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2747,
+    "completion_tokens": 615,
+    "total_tokens": 3362
+  },
+  {
+    "timestamp": "2025-10-27T21:43:49.988268",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3800,
+    "completion_tokens": 757,
+    "total_tokens": 4557
+  },
+  {
+    "timestamp": "2025-10-27T21:44:21.809647",
+    "agent_name": "AI一致性检查",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3904,
+    "completion_tokens": 827,
+    "total_tokens": 4731
+  },
+  {
+    "timestamp": "2025-10-28T20:01:40.302799",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 633,
+    "completion_tokens": 846,
+    "total_tokens": 1479
+  },
+  {
+    "timestamp": "2025-10-28T20:02:28.389782",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1208,
+    "completion_tokens": 1228,
+    "total_tokens": 2436
+  },
+  {
+    "timestamp": "2025-10-28T20:02:58.617095",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2671,
+    "completion_tokens": 766,
+    "total_tokens": 3437
+  },
+  {
+    "timestamp": "2025-10-28T20:03:31.164595",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2668,
+    "completion_tokens": 822,
+    "total_tokens": 3490
+  },
+  {
+    "timestamp": "2025-10-28T20:04:08.252607",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2665,
+    "completion_tokens": 950,
+    "total_tokens": 3615
+  },
+  {
+    "timestamp": "2025-10-28T20:04:35.647843",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2669,
+    "completion_tokens": 679,
+    "total_tokens": 3348
+  },
+  {
+    "timestamp": "2025-10-28T20:05:09.342198",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2664,
+    "completion_tokens": 806,
+    "total_tokens": 3470
+  },
+  {
+    "timestamp": "2025-10-28T20:05:42.468407",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2668,
+    "completion_tokens": 824,
+    "total_tokens": 3492
+  },
+  {
+    "timestamp": "2025-10-28T20:06:13.612558",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2663,
+    "completion_tokens": 793,
+    "total_tokens": 3456
+  },
+  {
+    "timestamp": "2025-10-28T20:06:56.311320",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2665,
+    "completion_tokens": 1062,
+    "total_tokens": 3727
+  },
+  {
+    "timestamp": "2025-10-28T20:07:33.763244",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2663,
+    "completion_tokens": 911,
+    "total_tokens": 3574
+  },
+  {
+    "timestamp": "2025-10-28T20:08:08.750129",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2665,
+    "completion_tokens": 879,
+    "total_tokens": 3544
+  },
+  {
+    "timestamp": "2025-10-28T20:08:41.785227",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2665,
+    "completion_tokens": 840,
+    "total_tokens": 3505
+  },
+  {
+    "timestamp": "2025-10-28T20:09:21.162502",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2663,
+    "completion_tokens": 1003,
+    "total_tokens": 3666
+  },
+  {
+    "timestamp": "2025-10-28T20:09:56.225369",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2662,
+    "completion_tokens": 885,
+    "total_tokens": 3547
+  },
+  {
+    "timestamp": "2025-10-28T20:10:34.723597",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2662,
+    "completion_tokens": 948,
+    "total_tokens": 3610
+  },
+  {
+    "timestamp": "2025-10-28T20:11:08.372102",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2663,
+    "completion_tokens": 822,
+    "total_tokens": 3485
+  },
+  {
+    "timestamp": "2025-10-28T20:11:42.764143",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2664,
+    "completion_tokens": 865,
+    "total_tokens": 3529
+  },
+  {
+    "timestamp": "2025-10-28T20:12:13.497699",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2665,
+    "completion_tokens": 774,
+    "total_tokens": 3439
+  },
+  {
+    "timestamp": "2025-10-28T20:12:40.894602",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2667,
+    "completion_tokens": 668,
+    "total_tokens": 3335
+  },
+  {
+    "timestamp": "2025-10-28T21:28:30.075316",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 633,
+    "completion_tokens": 989,
+    "total_tokens": 1622
+  },
+  {
+    "timestamp": "2025-10-28T21:29:35.575297",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1354,
+    "completion_tokens": 1698,
+    "total_tokens": 3052
+  },
+  {
+    "timestamp": "2025-10-28T21:29:58.785279",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3153,
+    "completion_tokens": 580,
+    "total_tokens": 3733
+  },
+  {
+    "timestamp": "2025-10-28T21:30:30.276039",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3148,
+    "completion_tokens": 816,
+    "total_tokens": 3964
+  },
+  {
+    "timestamp": "2025-10-28T21:31:04.657652",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3149,
+    "completion_tokens": 851,
+    "total_tokens": 4000
+  },
+  {
+    "timestamp": "2025-10-28T21:31:37.430678",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4464,
+    "completion_tokens": 788,
+    "total_tokens": 5252
+  },
+  {
+    "timestamp": "2025-10-28T21:32:21.110000",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4896,
+    "completion_tokens": 1112,
+    "total_tokens": 6008
+  },
+  {
+    "timestamp": "2025-10-28T21:33:04.300821",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4938,
+    "completion_tokens": 1101,
+    "total_tokens": 6039
+  },
+  {
+    "timestamp": "2025-10-28T21:33:35.146117",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5370,
+    "completion_tokens": 795,
+    "total_tokens": 6165
+  },
+  {
+    "timestamp": "2025-10-28T21:34:18.517460",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5014,
+    "completion_tokens": 1113,
+    "total_tokens": 6127
+  },
+  {
+    "timestamp": "2025-10-28T21:34:56.790763",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5446,
+    "completion_tokens": 972,
+    "total_tokens": 6418
+  },
+  {
+    "timestamp": "2025-10-28T21:35:34.166092",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3143,
+    "completion_tokens": 950,
+    "total_tokens": 4093
+  },
+  {
+    "timestamp": "2025-10-28T21:36:11.898890",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3145,
+    "completion_tokens": 947,
+    "total_tokens": 4092
+  },
+  {
+    "timestamp": "2025-10-28T21:36:44.073312",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3143,
+    "completion_tokens": 819,
+    "total_tokens": 3962
+  },
+  {
+    "timestamp": "2025-10-28T21:37:36.569465",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5206,
+    "completion_tokens": 1347,
+    "total_tokens": 6553
+  },
+  {
+    "timestamp": "2025-10-28T21:38:05.397989",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5638,
+    "completion_tokens": 740,
+    "total_tokens": 6378
+  },
+  {
+    "timestamp": "2025-10-28T21:38:53.505240",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5202,
+    "completion_tokens": 1263,
+    "total_tokens": 6465
+  },
+  {
+    "timestamp": "2025-10-28T21:39:35.337118",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5634,
+    "completion_tokens": 1064,
+    "total_tokens": 6698
+  },
+  {
+    "timestamp": "2025-10-28T21:40:13.918547",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4944,
+    "completion_tokens": 995,
+    "total_tokens": 5939
+  },
+  {
+    "timestamp": "2025-10-28T21:40:45.598270",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5376,
+    "completion_tokens": 784,
+    "total_tokens": 6160
+  },
+  {
+    "timestamp": "2025-10-28T21:41:21.374085",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3145,
+    "completion_tokens": 928,
+    "total_tokens": 4073
+  },
+  {
+    "timestamp": "2025-10-28T21:41:59.301511",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3142,
+    "completion_tokens": 915,
+    "total_tokens": 4057
+  },
+  {
+    "timestamp": "2025-10-28T21:42:37.861481",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3144,
+    "completion_tokens": 977,
+    "total_tokens": 4121
+  },
+  {
+    "timestamp": "2025-10-28T21:43:25.769461",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5162,
+    "completion_tokens": 1228,
+    "total_tokens": 6390
+  },
+  {
+    "timestamp": "2025-10-28T21:43:55.631822",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5594,
+    "completion_tokens": 768,
+    "total_tokens": 6362
+  },
+  {
+    "timestamp": "2025-10-28T21:44:43.559046",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5136,
+    "completion_tokens": 1253,
+    "total_tokens": 6389
+  },
+  {
+    "timestamp": "2025-10-28T21:45:16.690426",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5568,
+    "completion_tokens": 814,
+    "total_tokens": 6382
+  },
+  {
+    "timestamp": "2025-10-28T21:46:13.349020",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5264,
+    "completion_tokens": 1445,
+    "total_tokens": 6709
+  },
+  {
+    "timestamp": "2025-10-28T21:46:55.188557",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5696,
+    "completion_tokens": 1055,
+    "total_tokens": 6751
+  },
+  {
+    "timestamp": "2025-10-28T21:47:32.210065",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3144,
+    "completion_tokens": 920,
+    "total_tokens": 4064
+  },
+  {
+    "timestamp": "2025-10-28T21:48:10.361344",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3143,
+    "completion_tokens": 951,
+    "total_tokens": 4094
+  },
+  {
+    "timestamp": "2025-10-28T21:48:44.865014",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3141,
+    "completion_tokens": 873,
+    "total_tokens": 4014
+  },
+  {
+    "timestamp": "2025-10-28T21:49:29.852684",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5146,
+    "completion_tokens": 1184,
+    "total_tokens": 6330
+  },
+  {
+    "timestamp": "2025-10-28T21:50:09.555860",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5578,
+    "completion_tokens": 984,
+    "total_tokens": 6562
+  },
+  {
+    "timestamp": "2025-10-28T21:51:04.469689",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5208,
+    "completion_tokens": 1388,
+    "total_tokens": 6596
+  },
+  {
+    "timestamp": "2025-10-28T21:51:39.854659",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5640,
+    "completion_tokens": 880,
+    "total_tokens": 6520
+  },
+  {
+    "timestamp": "2025-10-28T21:52:19.724392",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5052,
+    "completion_tokens": 1029,
+    "total_tokens": 6081
+  },
+  {
+    "timestamp": "2025-10-28T21:52:53.301482",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5484,
+    "completion_tokens": 844,
+    "total_tokens": 6328
+  },
+  {
+    "timestamp": "2025-10-28T21:53:27.836683",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3143,
+    "completion_tokens": 897,
+    "total_tokens": 4040
+  },
+  {
+    "timestamp": "2025-10-28T21:54:01.223885",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3139,
+    "completion_tokens": 855,
+    "total_tokens": 3994
+  },
+  {
+    "timestamp": "2025-10-28T21:54:34.755926",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3144,
+    "completion_tokens": 855,
+    "total_tokens": 3999
+  },
+  {
+    "timestamp": "2025-10-28T21:55:25.095650",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5100,
+    "completion_tokens": 1308,
+    "total_tokens": 6408
+  },
+  {
+    "timestamp": "2025-10-28T21:56:06.514053",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5532,
+    "completion_tokens": 1042,
+    "total_tokens": 6574
+  },
+  {
+    "timestamp": "2025-10-28T21:56:51.360880",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5016,
+    "completion_tokens": 1166,
+    "total_tokens": 6182
+  },
+  {
+    "timestamp": "2025-10-28T21:57:27.750235",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5448,
+    "completion_tokens": 924,
+    "total_tokens": 6372
+  },
+  {
+    "timestamp": "2025-10-28T21:58:11.339419",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5016,
+    "completion_tokens": 1124,
+    "total_tokens": 6140
+  },
+  {
+    "timestamp": "2025-10-28T21:58:44.265215",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5448,
+    "completion_tokens": 820,
+    "total_tokens": 6268
+  },
+  {
+    "timestamp": "2025-10-28T21:59:13.614252",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3143,
+    "completion_tokens": 741,
+    "total_tokens": 3884
+  },
+  {
+    "timestamp": "2025-10-28T21:59:40.539260",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3140,
+    "completion_tokens": 659,
+    "total_tokens": 3799
+  },
+  {
+    "timestamp": "2025-10-28T22:00:13.032200",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3140,
+    "completion_tokens": 848,
+    "total_tokens": 3988
+  },
+  {
+    "timestamp": "2025-10-28T22:00:47.928265",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4788,
+    "completion_tokens": 865,
+    "total_tokens": 5653
+  },
+  {
+    "timestamp": "2025-10-28T22:01:29.068955",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5220,
+    "completion_tokens": 1025,
+    "total_tokens": 6245
+  },
+  {
+    "timestamp": "2025-10-28T22:02:00.878865",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4622,
+    "completion_tokens": 822,
+    "total_tokens": 5444
+  },
+  {
+    "timestamp": "2025-10-28T22:02:30.041373",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5054,
+    "completion_tokens": 721,
+    "total_tokens": 5775
+  },
+  {
+    "timestamp": "2025-10-28T22:03:16.603300",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5002,
+    "completion_tokens": 1185,
+    "total_tokens": 6187
+  },
+  {
+    "timestamp": "2025-10-28T22:03:53.703850",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5434,
+    "completion_tokens": 940,
+    "total_tokens": 6374
+  },
+  {
+    "timestamp": "2025-10-28T22:04:27.615898",
+    "agent_name": "AI一致性检查",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 6116,
+    "completion_tokens": 835,
+    "total_tokens": 6951
+  },
+  {
+    "timestamp": "2025-11-05T19:56:43.648943",
+    "agent_name": "AI创意总监",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 633,
+    "completion_tokens": 770,
+    "total_tokens": 1403
+  },
+  {
+    "timestamp": "2025-11-05T19:57:35.301551",
+    "agent_name": "AI角色设计师",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 1131,
+    "completion_tokens": 1332,
+    "total_tokens": 2463
+  },
+  {
+    "timestamp": "2025-11-05T19:57:59.001208",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2662,
+    "completion_tokens": 536,
+    "total_tokens": 3198
+  },
+  {
+    "timestamp": "2025-11-05T19:58:22.735922",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2660,
+    "completion_tokens": 615,
+    "total_tokens": 3275
+  },
+  {
+    "timestamp": "2025-11-05T19:58:54.427610",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2660,
+    "completion_tokens": 797,
+    "total_tokens": 3457
+  },
+  {
+    "timestamp": "2025-11-05T19:59:12.748582",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3712,
+    "completion_tokens": 446,
+    "total_tokens": 4158
+  },
+  {
+    "timestamp": "2025-11-05T19:59:53.138751",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4146,
+    "completion_tokens": 1030,
+    "total_tokens": 5176
+  },
+  {
+    "timestamp": "2025-11-05T20:00:26.465549",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 3870,
+    "completion_tokens": 860,
+    "total_tokens": 4730
+  },
+  {
+    "timestamp": "2025-11-05T20:01:04.149110",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4304,
+    "completion_tokens": 900,
+    "total_tokens": 5204
+  },
+  {
+    "timestamp": "2025-11-05T20:01:43.234270",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4236,
+    "completion_tokens": 957,
+    "total_tokens": 5193
+  },
+  {
+    "timestamp": "2025-11-05T20:02:19.305533",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4670,
+    "completion_tokens": 934,
+    "total_tokens": 5604
+  },
+  {
+    "timestamp": "2025-11-05T20:02:54.674820",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2656,
+    "completion_tokens": 942,
+    "total_tokens": 3598
+  },
+  {
+    "timestamp": "2025-11-05T20:03:30.347833",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2658,
+    "completion_tokens": 912,
+    "total_tokens": 3570
+  },
+  {
+    "timestamp": "2025-11-05T20:04:06.622244",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 927,
+    "total_tokens": 3582
+  },
+  {
+    "timestamp": "2025-11-05T20:04:56.599525",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4526,
+    "completion_tokens": 1299,
+    "total_tokens": 5825
+  },
+  {
+    "timestamp": "2025-11-05T20:05:31.133437",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4960,
+    "completion_tokens": 900,
+    "total_tokens": 5860
+  },
+  {
+    "timestamp": "2025-11-05T20:06:14.454575",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4466,
+    "completion_tokens": 1126,
+    "total_tokens": 5592
+  },
+  {
+    "timestamp": "2025-11-05T20:06:48.945005",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4900,
+    "completion_tokens": 891,
+    "total_tokens": 5791
+  },
+  {
+    "timestamp": "2025-11-05T20:07:37.481972",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4496,
+    "completion_tokens": 1260,
+    "total_tokens": 5756
+  },
+  {
+    "timestamp": "2025-11-05T20:08:05.766075",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4930,
+    "completion_tokens": 732,
+    "total_tokens": 5662
+  },
+  {
+    "timestamp": "2025-11-05T20:08:41.400542",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 922,
+    "total_tokens": 3577
+  },
+  {
+    "timestamp": "2025-11-05T20:09:15.749442",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2659,
+    "completion_tokens": 859,
+    "total_tokens": 3518
+  },
+  {
+    "timestamp": "2025-11-05T20:09:58.852875",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 1054,
+    "total_tokens": 3709
+  },
+  {
+    "timestamp": "2025-11-05T20:10:46.414280",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4486,
+    "completion_tokens": 1258,
+    "total_tokens": 5744
+  },
+  {
+    "timestamp": "2025-11-05T20:11:24.693976",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4920,
+    "completion_tokens": 975,
+    "total_tokens": 5895
+  },
+  {
+    "timestamp": "2025-11-05T20:12:07.092429",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4360,
+    "completion_tokens": 1089,
+    "total_tokens": 5449
+  },
+  {
+    "timestamp": "2025-11-05T20:12:47.900675",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4794,
+    "completion_tokens": 1036,
+    "total_tokens": 5830
+  },
+  {
+    "timestamp": "2025-11-05T20:13:35.679746",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4750,
+    "completion_tokens": 1257,
+    "total_tokens": 6007
+  },
+  {
+    "timestamp": "2025-11-05T20:14:10.478637",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5184,
+    "completion_tokens": 888,
+    "total_tokens": 6072
+  },
+  {
+    "timestamp": "2025-11-05T20:14:44.064685",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 861,
+    "total_tokens": 3516
+  },
+  {
+    "timestamp": "2025-11-05T20:15:22.975666",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2656,
+    "completion_tokens": 1011,
+    "total_tokens": 3667
+  },
+  {
+    "timestamp": "2025-11-05T20:16:01.662863",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 958,
+    "total_tokens": 3613
+  },
+  {
+    "timestamp": "2025-11-05T20:16:57.932798",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4364,
+    "completion_tokens": 1415,
+    "total_tokens": 5779
+  },
+  {
+    "timestamp": "2025-11-05T20:17:37.092535",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4798,
+    "completion_tokens": 984,
+    "total_tokens": 5782
+  },
+  {
+    "timestamp": "2025-11-05T20:18:34.364293",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4664,
+    "completion_tokens": 1466,
+    "total_tokens": 6130
+  },
+  {
+    "timestamp": "2025-11-05T20:19:11.691846",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5098,
+    "completion_tokens": 941,
+    "total_tokens": 6039
+  },
+  {
+    "timestamp": "2025-11-05T20:20:03.666970",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4558,
+    "completion_tokens": 1336,
+    "total_tokens": 5894
+  },
+  {
+    "timestamp": "2025-11-05T20:20:34.452735",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4992,
+    "completion_tokens": 772,
+    "total_tokens": 5764
+  },
+  {
+    "timestamp": "2025-11-05T20:21:07.067150",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 831,
+    "total_tokens": 3486
+  },
+  {
+    "timestamp": "2025-11-05T20:21:43.444273",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 923,
+    "total_tokens": 3578
+  },
+  {
+    "timestamp": "2025-11-05T20:22:22.179043",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 988,
+    "total_tokens": 3643
+  },
+  {
+    "timestamp": "2025-11-05T20:23:01.172371",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4304,
+    "completion_tokens": 1014,
+    "total_tokens": 5318
+  },
+  {
+    "timestamp": "2025-11-05T20:23:33.408543",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4738,
+    "completion_tokens": 817,
+    "total_tokens": 5555
+  },
+  {
+    "timestamp": "2025-11-05T20:24:23.928980",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4488,
+    "completion_tokens": 1292,
+    "total_tokens": 5780
+  },
+  {
+    "timestamp": "2025-11-05T20:24:59.399237",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4922,
+    "completion_tokens": 891,
+    "total_tokens": 5813
+  },
+  {
+    "timestamp": "2025-11-05T20:25:54.035488",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4618,
+    "completion_tokens": 1447,
+    "total_tokens": 6065
+  },
+  {
+    "timestamp": "2025-11-05T20:26:35.545308",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5052,
+    "completion_tokens": 1024,
+    "total_tokens": 6076
+  },
+  {
+    "timestamp": "2025-11-05T20:27:07.590438",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 860,
+    "total_tokens": 3515
+  },
+  {
+    "timestamp": "2025-11-05T20:27:54.950197",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2655,
+    "completion_tokens": 1258,
+    "total_tokens": 3913
+  },
+  {
+    "timestamp": "2025-11-05T20:28:36.531753",
+    "agent_name": "AI场景编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 2657,
+    "completion_tokens": 1108,
+    "total_tokens": 3765
+  },
+  {
+    "timestamp": "2025-11-05T20:29:27.644154",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4362,
+    "completion_tokens": 1337,
+    "total_tokens": 5699
+  },
+  {
+    "timestamp": "2025-11-05T20:30:10.020235",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4796,
+    "completion_tokens": 1070,
+    "total_tokens": 5866
+  },
+  {
+    "timestamp": "2025-11-05T20:31:09.728556",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5158,
+    "completion_tokens": 1645,
+    "total_tokens": 6803
+  },
+  {
+    "timestamp": "2025-11-05T20:31:41.476933",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5592,
+    "completion_tokens": 833,
+    "total_tokens": 6425
+  },
+  {
+    "timestamp": "2025-11-05T20:32:54.902192",
+    "agent_name": "AI对话编剧",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 4858,
+    "completion_tokens": 1867,
+    "total_tokens": 6725
+  },
+  {
+    "timestamp": "2025-11-05T20:33:31.058877",
+    "agent_name": "AI视觉导演",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5292,
+    "completion_tokens": 924,
+    "total_tokens": 6216
+  },
+  {
+    "timestamp": "2025-11-05T20:34:02.544339",
+    "agent_name": "AI一致性检查",
+    "model": "deepseek-chat",
+    "topic": "",
+    "step": "",
+    "prompt_tokens": 5624,
+    "completion_tokens": 775,
+    "total_tokens": 6399
+  }
+]

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 基于DeepSeek大模型的多智能体协作短剧剧本生成系统
 AI-Powered Multi-Agent Script Generation System with DeepSeek Integration
@@ -12,39 +13,22 @@ from dataclasses import dataclass, asdict
 from abc import ABC, abstractmethod
 from datetime import datetime
 from openai import OpenAI
-from token_usage_log import TokenUsageLogger
-from config import Config
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from core.token_usage_log import TokenUsageLogger
+from core.config import Config
+from core.data_structures import ScriptScene, ScriptOutput
 
-@dataclass
-class ScriptScene:
-    """剧本场景数据结构"""
-    scene_number: int
-    location: str
-    time: str
-    characters: List[str]
-    dialogue: List[Dict[str, str]]  # [{"character": "角色名", "line": "台词", "action": "动作描述"}]
-    visual_description: str
-    mood: str
-    duration_seconds: int
-    # 新增字段
-    scene_purpose: str = ""  # 场景在剧情中的作用
-    emotional_arc: str = ""  # 情感变化弧线
-    continuity_notes: str = ""  # 连贯性说明
-    dialogue_analysis: str = ""  # 对话分析
+# 延迟导入协调器以避免循环导入
+def get_orchestrator():
+    from core.orchestrator import AIMultiAgentOrchestratorV2
+    return AIMultiAgentOrchestratorV2
 
-
-@dataclass
-class ScriptOutput:
-    """完整剧本输出结构"""
-    title: str
-    theme: str
-    genre: str
-    total_duration: int
-    characters: List[Dict[str, str]]  # [{"name": "角色名", "description": "角色描述"}]
-    scenes: List[ScriptScene]
-    visual_style: str
-    created_at: str
+# 为了向后兼容，提供一个工厂函数
+def AIMultiAgentOrchestrator():
+    return get_orchestrator()()
 
 
 class DeepSeekClient:

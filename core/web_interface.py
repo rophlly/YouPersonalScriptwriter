@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 基于DeepSeek大模型的多智能体剧本生成Web界面
 AI-Powered Multi-Agent Script Generation Web Interface
@@ -7,8 +8,12 @@ import streamlit as st
 import asyncio
 import json
 from datetime import datetime
-from ai_agents import AIMultiAgentOrchestrator
-from config import Config
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from core.ai_agents import AIMultiAgentOrchestrator
+from core.config import Config
 import threading
 import queue
 import time

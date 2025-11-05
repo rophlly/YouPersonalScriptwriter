@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 测试DeepSeek API连接
 Test DeepSeek API Connection

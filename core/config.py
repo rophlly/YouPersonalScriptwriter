@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 配置文件 - API密钥和设置管理
 Configuration File - API Keys and Settings Management

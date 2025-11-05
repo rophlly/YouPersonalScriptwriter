@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 Token使用记录模块
 Token Usage Logging Module
